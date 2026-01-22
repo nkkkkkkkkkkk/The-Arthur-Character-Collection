@@ -9,7 +9,7 @@ const collection = [
   name : "Arthur Read",
   animal : "Aardvark",
   personality : "Kind and thoughtful",
-  bio : "Arthur Read is a kind and thoughtful third-grade who enjoys reading, spending time with friends, and doing his best at school. He sometimes makes mistakes but he learns from his experiences. Arthur values honesty and friendship, and he often tries to do what is right, even when it is difficult.",
+  bio : "A kind and thoughtful third-grade who enjoys reading, spending time with friends, and doing his best at school. He sometimes makes mistakes but he learns from his experiences. Arthur values honesty and friendship, and he often tries to do what is right, even when it is difficult.",
   image :"images/arthur.jpeg",
   },
 
